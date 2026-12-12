@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "FreeLong"
+abstract: "Code of the paper Far, Not Just Long: What Limits Long-Context Speculative Decoding (code coming soon)."
+authors: &authors
+  - family-names: "Lin"
+    given-names: "Xiaolin"
+    affiliation: "TU Darmstadt"
+  - family-names: "Wu"
+    given-names: "Kai-Chiang"
+    affiliation: "NYCU"
+  - family-names: "Gabbay"
+    given-names: "Freddy"
+    affiliation: "The Hebrew University of Jerusalem"
+  - family-names: "Huang"
+    given-names: "Shaoyi"
+    affiliation: "Stevens Institute of Technology"
+  - family-names: "Li"
+    given-names: "Bing"
+    affiliation: "TU Ilmenau"
+  - family-names: "Zhang"
+    given-names: "Grace Li"
+    affiliation: "TU Darmstadt"
+repository-code: "https://github.com/TUDa-HWAI/FreeLong"
+url: "https://tuda-hwai.github.io/projects/FreeLong/"
+preferred-citation:
+  type: article
+  title: "Far, Not Just Long: What Limits Long-Context Speculative Decoding"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.03576"
+  doi: "10.48550/arXiv.2612.03576"
+  url: "https://arxiv.org/abs/2612.03576"
