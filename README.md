@@ -17,6 +17,12 @@ Speculative drafters lose acceptance on long inputs. The main reason is **distan
 
 On RULER at 32K, FreeLong lifts Qwen3-4B DFlash from 1.67 to 4.03 tokens per step, and across ten released drafters it decodes 1.6–6.6× faster than the target alone in SGLang.
 
+## Method
+
+![Figure 5 of the paper: the method](assets/method.png)
+
+*Figure 5 of the paper.* FreeLong moves the needed text into the drafter's effective range. Four semantic retrieval heads (SRHs) of one target layer score the input's sentences. The best sentences, two more copies of the best three, and the 512 most recent tokens form the working set, whose positions are renumbered from 0. In this real step (target Qwen3-4B, drafter DFlash), the needed sentence starts at position 19,735 of the input, 12,814 tokens back and beyond R; the working set places it 535 tokens back (position 1,513), within R. Over the whole answer, τ rises from 1.60 with the original drafter to 4.30 with FreeLong.
+
 More results and an animated walk-through of the method are on the [project page](https://tuda-hwai.github.io/projects/FreeLong/).
 
 ## Citation
